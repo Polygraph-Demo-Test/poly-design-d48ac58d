@@ -1,0 +1,44 @@
+{
+  "name": "@juristr/tusky-design",
+  "version": "0.0.0",
+  "description": "Tusky Design System components",
+  "author": "Juri Strumpflohner",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juristr/tusky-design.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juristr/tusky-design/issues"
+  },
+  "homepage": "https://github.com/juristr/tusky-design#readme",
+  "keywords": [
+    "design-system",
+    "components",
+    "ui"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test-storybook": "vitest --config=vitest.config.storybook.ts --run"
+  },
+  "nx": {
+    "tags": [
+      "scope:shared",
+      "type:ui"
+    ]
+  },
+  "dependencies": {
+    "clsx": "^2.1.1"
+  }
+}
